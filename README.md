@@ -1,6 +1,7 @@
 ## Bonjour, Je suis **Maxime Guillemette**
 
-**Développeur web à Montréal.** Je fais des sites et applications web en React, Html, Css et Javascript. Quand je ne suis pas en train de coder un site, je travaille sur des projets de jeux dans Unreal Engine.
+**Développeur web à Montréal.** 
+Je fais des sites et applications web en React, Html, Css et Javascript. Quand je ne suis pas en train de coder un site, je travaille sur des projets de jeux dans Unreal Engine.
 
 
 ##  Mes outils
